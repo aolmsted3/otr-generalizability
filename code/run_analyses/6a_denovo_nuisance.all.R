@@ -76,7 +76,6 @@ source(here::here("code/run_analyses/1_wrappers.R"))
       filter(is.na(treat_any)==FALSE) %>%
       mutate(an_grp_01 = treat_any)
   }
-
   
 # ----- Run nuisance models to get pseudo-outcomes
 nuisance_output <- learn_nuisance(df = efgh,
@@ -93,5 +92,4 @@ nuisance_output <- learn_nuisance(df = efgh,
 
 # Save nuisance output
 saveRDS(nuisance_output, paste0(
-  "/projects/entericsepi/Allison/drotr_analysis/nuisance/
-  nuisance_", setting$outcome, "_", setting$seed, ".RData"))
+  "/projects/entericsepi/Allison/drotr_analysis/nuisance/nuisance_", setting$outcome, "_", setting$seed, ".RData"))

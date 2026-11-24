@@ -25,54 +25,6 @@ here::i_am("code/run_analyses/5_prescribed.effects.R")
 source(here::here("code/run_analyses/1_wrappers.R"))
 
 # ------------------------------------------------------------------------------
-# Define covariate list and SuperLearner libraries
-# ------------------------------------------------------------------------------
-
-# ----- Load W List (all EFGH covariates, does not have to match ABCD)
-W_list <- c("site",  
-            "fac_12", "fac_14", "fac_15", "fac_21", "fac_22",
-            "fac_24", "fac_25", "fac_27", "fac_29", "fac_31", 
-            "fac_41", "fac_42", "fac_43", "fac_44", "fac_51",
-            "fac_52", "fac_53", "fac_54", "fac_55", "fac_56",
-            "fac_61", "fac_62", "fac_63", "fac_64", "fac_65",
-            "fac_71", "fac_72", "month_en", "rotaseason",
-            "dy1_scrn_vomitall", 
-            "dy1_scrn_dehydr", "enroll_diar_blood",
-            "enroll_diar_blood_days", "enroll_diar_loose_num", "enroll_diar_vom_days",
-            "enroll_diar_vom_num", "enroll_diar_fever", "enroll_diar_fever_days",
-            "comorbid_bin", "comorbid_count",
-            "avemuac", "wfazscore", "lfazscore", "wflzscore",
-            "dy1_ant_sex", "agemchild", "an_ses_quintile", "an_tothhlt5",
-            "enroll_cg_moth_ed_cat", "water_drink_level", "sanitation_level",
-            "shigella_new", "adenovirus_new", "aeromonas_new", "astrovirus_new",
-            "campylobacter_new", "cryptosporidium_new", "cyclospora_new", "eaec_new",
-            "e_bieneusi_new", "e_histolytica_new", "tepec_new", "aepec_new", "st_etec_new",
-            "lt_etec_new", "giardia_new", "h_pylori_new", "isospora_new",
-            "norovirus_gi_new", "norovirus_gii_new", "rotavirus_new", "salmonella_new",
-            "sapovirus_new", "v_cholerae_new",
-            "shigella_bin", "adenovirus_bin", "aeromonas_bin",
-            "astrovirus_bin", "campylobacter_bin", "cryptosporidium_bin",
-            "cyclospora_bin", "eaec_bin", "e_bieneusi_bin", 
-            "e_histolytica_bin", "tepec_bin", "aepec_bin", "st_etec_bin",
-            "lt_etec_bin", "giardia_bin", "h_pylori_bin", "isospora_bin",
-            "norovirus_gi_bin", "norovirus_gii_bin", "rotavirus_bin",
-            "salmonella_bin", "sapovirus_bin", "v_cholerae_bin")
-
-
-# ----- define super learner libraries
-sl.library.outcome <- c("SL.glm", "SL.glmnet", "SL.ranger", "SL.earth",
-                        "SL.xgboost", "SL.outcome.1", "SL.outcome.2", "SL.outcome.3",
-                        "SL.outcome.11", "SL.outcome.4", "SL.outcome.5", "SL.outcome.6",
-                        "SL.outcome.7", "SL.outcome.8", "SL.outcome.9", "SL.outcome.10")
-
-sl.library.treatment <- c("SL.mean", "SL.glm", "SL.glmnet", "SL.ranger", "SL.earth",
-                          "SL.xgboost", "SL.treatment")
-
-sl.library.missingness <- c("SL.mean", "SL.glm", "SL.glmnet", "SL.ranger", "SL.earth",
-                            "SL.xgboost", "SL.missing")
-
-
-# ------------------------------------------------------------------------------
 # Day 3 Diarrhea
 # ------------------------------------------------------------------------------
 #Must change treatment assignment to exclude light contact abx
@@ -107,8 +59,7 @@ apply_all
 # ----- Save results
 saveRDS(apply_all$results, 
         here::here(paste0(
-        "/projects/entericsepi/Allison/drotr_analysis/results/
-        treat_prescribed_who_diar.RData")))
+        "/projects/entericsepi/Allison/drotr_analysis/results/treat_prescribed_who_diar.RData")))
 
 
 # ----- hosp90death
@@ -143,8 +94,7 @@ apply_all
 # ----- Save results
 saveRDS(apply_all$results, 
         here::here(paste0(
-        "/projects/entericsepi/Allison/drotr_analysis/results/
-        treat_prescribed_who_hosp.RData")))
+        "/projects/entericsepi/Allison/drotr_analysis/results/treat_prescribed_who_hosp.RData")))
 
 
 # ----- lazd90
@@ -181,5 +131,4 @@ apply_all
 # ----- Save results
 saveRDS(apply_all$results, 
         here::here(paste0(
-        "/projects/entericsepi/Allison/drotr_analysis/results/
-        treat_prescribed_who_laz.RData")))
+        "/projects/entericsepi/Allison/drotr_analysis/results/treat_prescribed_who_laz.RData")))

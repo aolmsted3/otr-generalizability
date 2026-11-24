@@ -87,10 +87,8 @@ source(here::here("code/run_analyses/2_CATE_ABCD_comp.R"))
       mutate(an_grp_01 = treat_any)
   }
 
-
 # ----- Run estimation for child level expected benefit for seed
-nuisance_file <- paste0("/projects/entericsepi/Allison/drotr_analysis/nuisance/
-                        nuisance_", setting$outcome, "_", setting$seed, ".RData")
+nuisance_file <- paste0("/projects/entericsepi/Allison/drotr_analysis/nuisance/nuisance_", setting$outcome, "_", setting$seed, ".RData")
 nuisance_output <- readRDS(nuisance_file)
 
 nuisance_models <- nuisance_output$nuisance_models
@@ -116,9 +114,7 @@ results <- estimate_OTR(df = efgh,
 
 # ----- Save results
 saveRDS(results$results, paste0(
-  "/projects/entericsepi/Allison/drotr_analysis/results/
-  results_", setting$outcome, "_", setting$seed, ".RData"))
+  "/projects/entericsepi/Allison/drotr_analysis/results/results_", setting$outcome, "_", setting$seed, ".RData"))
 
 saveRDS(results$CATE_models, paste0(
-  "/projects/entericsepi/Allison/drotr_analysis/cate/
-  catemodels_", setting$outcome, "_", setting$seed, ".RData"))
+  "/projects/entericsepi/Allison/drotr_analysis/cate/catemodels_", setting$outcome, "_", setting$seed, ".RData"))
