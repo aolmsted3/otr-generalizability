@@ -2,6 +2,7 @@
 # SuperLearner wrappers for OTR generalizability analysis
 # ------------------------------------------------------------------------------
 
+#--- Dropped in SL wrappers due to computation limitations
 .SL.require <- function(package, message = paste('loading required package (', package, ') failed', sep = '')) {
   if(!requireNamespace(package, quietly = FALSE)) {
     stop(message, call. = FALSE)
