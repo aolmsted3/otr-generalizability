@@ -25,7 +25,7 @@ here::i_am("code/run_analyses/6b_denovo_cate.all.R")
 source(here::here("code/run_analyses/1_wrappers.R"))
 
 # ----- Load ABCD CATE Models
-source(here::here("code/run_analyses/2_CATE_ABCD_comp.R"))
+source(here::here("code/run_analyses/6_CATE_EFGH_comp.R"))
 
 
 #-------------------------------------------------------------------------------
@@ -89,6 +89,7 @@ source(here::here("code/run_analyses/2_CATE_ABCD_comp.R"))
 
 # ----- Run estimation for child level expected benefit for seed
 nuisance_file <- paste0("/projects/entericsepi/Allison/drotr_analysis/nuisance/nuisance_", setting$outcome, "_", setting$seed, ".RData")
+# nuisance_file <- paste0("results/nuisance_", setting$outcome, "_", setting$seed, ".RData")
 nuisance_output <- readRDS(nuisance_file)
 
 nuisance_models <- nuisance_output$nuisance_models
