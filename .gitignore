@@ -1,0 +1,10 @@
+.Rhistory
+*.Rproj*
+
+data/raw_data*
+data/clean_data*
+
+code/simulate_data*
+
+results/*
+figures/*
