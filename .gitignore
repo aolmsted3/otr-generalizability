@@ -6,5 +6,7 @@ data/clean_data*
 
 code/simulate_data*
 
-results/*
-figures/*
+results/*.rds
+results/*.RData
+
+figures/*.tiff
