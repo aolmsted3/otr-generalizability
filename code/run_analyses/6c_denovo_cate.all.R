@@ -15,7 +15,7 @@ library(stats)
 library(xgboost)
 library(here)
 
-here::i_am("code/run_analyses/6b_denovo_cate.all.R")
+here::i_am("code/run_analyses/6c_denovo_cate.all.R")
 
 # ------------------------------------------------------------------------------
 # Source Files (HPC)

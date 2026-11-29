@@ -15,7 +15,7 @@ library(stats)
 library(xgboost)
 library(here)
 
-here::i_am("code/run_analyses/6a_denovo_nuisance.all.R")
+here::i_am("code/run_analyses/6b_denovo_nuisance.all.R")
 
 # ------------------------------------------------------------------------------
 # Source Files
