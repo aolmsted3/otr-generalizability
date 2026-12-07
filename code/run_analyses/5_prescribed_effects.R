@@ -15,7 +15,7 @@ library(stats)
 library(xgboost)
 library(here)
 
-here::i_am("code/run_analyses/5_prescribed.effects.R")
+here::i_am("code/run_analyses/5_prescribed_effects.R")
 
 # ------------------------------------------------------------------------------
 # Source Files
